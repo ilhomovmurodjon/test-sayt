@@ -4,7 +4,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--b);color:var(--t);font:17px/1.45 system-ui,sans-serif}
 main{max-width:640px;margin:auto;padding:16px;min-height:100vh;display:flex;flex-direction:column}
-h2{margin:18px 0 6px}h3{white-space:pre-line;margin:10px 0 14px;font-size:19px}
+h2{margin:18px 0 6px}.top h2{margin:0}h3{white-space:pre-line;margin:10px 0 14px;font-size:19px}
 .muted{color:var(--m);font-size:15px;margin:0 0 12px}
 button,a.card{font:inherit;color:inherit;background:var(--c);border:1px solid var(--l);border-radius:12px;padding:12px 14px;width:100%;text-align:left;margin:6px 0;display:block;text-decoration:none;cursor:pointer}
 button:active,a.card:active{transform:scale(.99)}
