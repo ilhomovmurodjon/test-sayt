@@ -1,0 +1,7 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Testlar: fanni tanlang</title><link rel="stylesheet" href="style.css"><script src="tema.js"></script></head>
+<body><main id="m"></main><script src="fanlar.js"></script><script>
+const m=document.getElementById('m'),d=document.createElement('div');d.className='top';const h=document.createElement('h2');h.textContent='Testlar';d.append(h,temaTugma());
+const p=document.createElement('p');p.textContent='Fanni tanlang:';m.append(d,p);
+for(const f of FANLAR){const a=document.createElement('a');a.className='card';a.href=f.slug+'/';const b=document.createElement('b');b.textContent=f.nomi;const s=document.createElement('span');s.textContent=f.soni+' ta savol';a.append(b,s);m.append(a)}
+</script></body></html>
