@@ -21,13 +21,9 @@ a.card .arr{color:var(--m);font-size:22px}
 .bar{height:6px;border-radius:3px;background:var(--l);overflow:hidden;margin-top:8px}
 .bar i{display:block;height:100%;background:var(--a);border-radius:3px;transition:width .25s}
 /* bloklar */
+.row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0}.row button{margin:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-top:8px}
 .grid button{margin:0;text-align:center;padding:10px 6px;line-height:1.25}
-.grid button small{display:block;font-size:13px;color:var(--m)}
-.grid button.s-good{background:var(--g)}.grid button.s-mid{background:var(--y)}.grid button.s-low{background:var(--r)}
-.grid button.s-good small,.grid button.s-mid small,.grid button.s-low small{color:inherit;opacity:.85}
-.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--m);margin:12px 0 0}
-.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--k)}
 /* savol */
 .qhead{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:var(--m);margin-top:12px}
 .qhead b{color:var(--gt)}
